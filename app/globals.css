@@ -1,26 +1,30 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* Gold Colors */
+  --color-gold-primary: #8e621e;
+  --color-gold-secondary: #866939;
+  --color-gold-dark: #B8860B;
+  --color-gold-light: #BF9D59;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Background Colors */
+  --color-bg-black: #000000;
+  --color-bg-charcoal: #1A1A1A;
+  --color-bg-gray: #C0C0C0;
+  
+  /* Custom color utilities for Tailwind */
+  --color-gold: #A57412;
+  --color-dark-gold: #B8860B;
+  --color-light-gold: #BF9D59;
+  --color-charcoal: #1A1A1A;
+  --color-soft-gray: #C0C0C0;
 }
+.body {
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  font-family: 'Cinzel', serif;
 }
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.about-bg {
+  background-image: url('/images/about/bg.png');
+  background-size: fill;
+  /* background-position: ; */
 }
