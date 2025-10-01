@@ -9,19 +9,19 @@ export default function AboutSection() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <div className="relative w-full min-h-screen overflow-hidden">
+    <div className="relative w-full h-[130vh] overflow-hidden">
       {/* Background Image */}
       <img
         src="/images/about/bg.png"
         alt="Heritage jewelry collection"
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0"
       />
 
       {/* Dark Overlay for better text readability */}
       <div className="absolute inset-0 bg-black/40" />
 
       {/* Content */}
-      <div className="relative z-10">
+      <div className="absolute inset-0 ">
         {/* Header */}
         <div className="text-center">
           <motion.div
@@ -93,14 +93,14 @@ export default function AboutSection() {
               initial={{ opacity: 0, x: 50 }}
               animate={isInView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="order-1 md:order-2"
+              className="order-1 md:order-2 "
             >
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.8, delay: 0.4 }}
               >
-                 <h2 className="text-3xl md:text-4xl font-bold mb-6  bg-gradient-to-r from-gold via-light-gold to-gold-dark bg-clip-text text-transparent">
+                 <h2 className="text-3xl md:text-4xl font-bold text-center md:text-left mb-6  bg-gradient-to-r from-gold via-light-gold to-gold-dark bg-clip-text text-transparent">
                   Heritage & Craftsmanship
                 </h2>
               </motion.div>

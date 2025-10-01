@@ -25,7 +25,7 @@ export default function Header() {
     <motion.header 
       className="w-full fixed top-0 left-0 right-0 z-50 overflow-hidden transition-colors duration-300"
       style={{
-        backgroundColor: isScrolled ? "#0a0803" : "#000000",
+        backgroundColor: isScrolled ? "rgba(0, 0, 0, 0.9)" : "transparent",
         paddingTop: headerPadding,
         paddingBottom: headerPadding,
       }}
@@ -41,15 +41,15 @@ export default function Header() {
           <motion.div
             className="relative"
             style={{ scale: logoScale }}
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.98 }}
+            // whileHover={{ scale: 1.05 }}
+            // whileTap={{ scale: 0.98 }}
             transition={{ type: "spring", stiffness: 400, damping: 17 }}
           >
             <motion.div
-              whileHover={{ 
-                filter: "brightness(1.2) saturate(1.1)",
-                textShadow: "0 0 20px rgba(251, 191, 36, 0.5)"
-              }}
+              // whileHover={{ 
+              //   filter: "brightness(1.2) saturate(1.1)",
+              //   textShadow: "0 0 20px rgba(251, 191, 36, 0.5)"
+              // }}
               transition={{ duration: 0.3 }}
             >
               <Image
@@ -74,7 +74,7 @@ export default function Header() {
       </div>
 
       {/* Animated bottom border line */}
-      <div className="relative h-px bg-gradient-to-r from-transparent via-amber-400/30 to-transparent mt-4">
+      <div className={` ${isScrolled ? "hidden" : "block"} relative h-px bg-gradient-to-r from-transparent via-amber-400/30 to-transparent mt-4 `}>
         <motion.div
           className="absolute inset-0 bg-gradient-to-r from-transparent via-gold to-transparent"
           initial={{ scaleX: 0 }}

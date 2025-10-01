@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <rect width="500" height="500" fill="black"/>
+  <circle cx="250" cy="250" r="200" stroke="gold" stroke-width="4" fill="none"/>
+  <path d="M50,250 L250,50 L450,250 L250,450 Z" stroke="gold" stroke-width="4" fill="none"/>
+  <path d="M250,50 L250,450 M50,250 L450,250" stroke="gold" stroke-width="2" fill="none"/>
+  <circle cx="250" cy="250" r="100" stroke="gold" stroke-width="3" fill="none"/>
+  <circle cx="250" cy="250" r="5" fill="gold"/>
+</svg>
