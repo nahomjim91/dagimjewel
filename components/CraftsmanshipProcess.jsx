@@ -138,7 +138,7 @@ export default function CraftsmanshipProcess() {
           />
         </div>
               {/* Mobile Background Pattern - Vertical (Rotated 90deg) */}
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 h-64 w-[300vh] opacity-70 pointer-events-none z-0">
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 h- w-[300vh] opacity-70 pointer-events-none z-0">
           <img
             src="/images/craftsmanshipProcess/bg.svg"
             alt=""
