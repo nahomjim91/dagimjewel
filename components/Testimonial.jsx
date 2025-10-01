@@ -42,7 +42,7 @@ export default function AboutSection() {
 
 
   return (
-    <div className="relative w-full min-h-screen overflow-hidden mt-10 p">
+    <div className="relative w-full  overflow-hidden mt-10">
       {/* Background Image */}
       <img
         src="/images/about/bg.png"
