@@ -9,7 +9,7 @@ export default function AboutSection() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <div className="relative w-full h-[130vh] overflow-hidden">
+    <div className="relative w-full h-[130vh] overflow-hidden mt-10">
       {/* Background Image */}
       <img
         src="/images/about/bg.png"
@@ -53,14 +53,14 @@ export default function AboutSection() {
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
             transition={{ delay: 0.5, duration: 1 }}
-            className="mt-6 mx-auto w-48 sm:w-64 h-px bg-gradient-to-r from-transparent via-gold to-transparent"
+            className="mt-3 mx-auto w-48 sm:w-64 h-px bg-gradient-to-r from-transparent via-gold to-transparent"
           />
         </div>
 
         {/* Main Content */}
         <div
           ref={ref}
-          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 lg:py-16"
+          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 md:py-12 lg:py-16"
         >
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-center">
             {/* Image Section */}

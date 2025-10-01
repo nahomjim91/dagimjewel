@@ -17,63 +17,98 @@ export default function WorkCollection ()  {
   ];
 
   return (
-    <div className="min-h-screen bg-black text-white">
+    <div className="min-h-screen bg-black text-white relative overflow-hidden">
+      {/* Corner Backgrounds */}
+      {/* Top Left Corner */}
+      <div className="absolute top-0 left-0 w-64 h-64 pointer-events-none opacity-30">
+        <img 
+          src="/images/works/bgTL.svg" 
+          alt="" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+      
+      {/* Top Right Corner */}
+      <div className="absolute top-0 right-0 w-64 h-64 pointer-events-none opacity-30 ">
+        <img 
+          src="/images/works/bgTR.svg" 
+          alt="" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+      
+      {/* Bottom Left Corner */}
+      <div className="absolute bottom-0 left-0 w-64 h-64 pointer-events-none opacity-30 ">
+        <img 
+          src="/images/works/bgBL.svg" 
+          alt="" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+      
+      {/* Bottom Right Corner */}
+      <div className="absolute bottom-0 right-0 w-64 h-64 pointer-events-none opacity-30 transform ">
+        <img 
+          src="/images/works/bgBR.svg" 
+          alt="" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+
       {/* Hero Section */}
-     
-        <div className="text-center">
-          <motion.div
-            initial={{ opacity: 0, y: -30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="relative z-10"
+      <div className="text-center relative z-10 mt-5">
+        <motion.div
+          initial={{ opacity: 0, y: -30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="relative z-10"
+        >
+          <h1
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-2 md:mb-4 
+             bg-gradient-to-r from-gold via-light-gold to-gold-dark 
+             bg-clip-text text-transparent px-4"
           >
-            <h1
-              className=" sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-2 md:mb-4 
-               bg-gradient-to-r from-gold via-light-gold to-gold-dark 
-               bg-clip-text text-transparent px-4"
-            >
             Heritage Collection
-            </h1>
+          </h1>
 
-            <motion.p
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.3, duration: 0.8 }}
-              className="text-base  md:text-lg  text-white tracking-wide px-4"
-            >
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.3, duration: 0.8 }}
+            className="text-base md:text-lg text-white tracking-wide px-4"
+          >
             Crafted with passion, inspired by tradition. Each piece tells a story of Ethiopia's rich cultural heritage.
-            </motion.p>
-          </motion.div>
+          </motion.p>
+        </motion.div>
 
-          {/* Decorative line */}
-          <motion.div
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{ delay: 0.5, duration: 1 }}
-            className="mt-6 mx-auto w-48 sm:w-64 h-px bg-gradient-to-r from-transparent via-gold to-transparent"
-          />
-        </div>
+        {/* Decorative line */}
+        <motion.div
+          initial={{ scaleX: 0 }}
+          animate={{ scaleX: 1 }}
+          transition={{ delay: 0.5, duration: 1 }}
+          className="mt-6 mx-auto w-48 sm:w-64 h-px bg-gradient-to-r from-transparent via-gold to-transparent"
+        />
+      </div>
 
-       {/* Collection Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 p-6 max-w-7xl mx-auto">
+      {/* Collection Grid */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 p-6 max-w-7xl mx-auto relative z-10">
         {collections.map((item, index) => (
-         <motion.div
+          <motion.div
             key={item.id}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, amount: 0.3 }}
             transition={{ duration: 0.6 }}
-            className="relative group cursor-pointer overflow-hidden rounded-lg border border-gold-primary "
+            className="relative group cursor-pointer overflow-hidden rounded-lg border border-gold-primary"
             onClick={() => setSelectedItem(item)}
           >
             {/* Image Container */}
-            <div className="relative aspect-square ">
+            <div className="relative aspect-square">
               <img
                 src={`/images/works/${item.id}.png`}
                 alt={item.name}
-                className="w-full h-full object-fill "
+                className="w-full h-full object-fill"
               />
-              
             </div>
 
             {/* Text Overlay */}
@@ -87,4 +122,4 @@ export default function WorkCollection ()  {
       </div>
     </div>
   );
-};
+}

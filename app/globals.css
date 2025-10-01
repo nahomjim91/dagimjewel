@@ -24,7 +24,6 @@
   font-family: 'Cinzel', serif;
 }
 .about-bg {
-  background-image: url('/images/about/bg.png');
-  background-size: fill;
-  /* background-position: ; */
+  background-image: url('/images/craftsmanshipProcess/bg.svg');
+  background-position: center; ;
 }
