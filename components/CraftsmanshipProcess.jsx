@@ -55,16 +55,7 @@ export default function CraftsmanshipProcess() {
       </div>
       {/* Process Cards */}
       <div className="max-w-7xl mx-auto relative px-6 z-10">
-        {/* Background Pattern - Only visible on larger screens behind center image */}
-        <div className="hidden md:block absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 opacity-20 pointer-events-none z-0">
-          <img
-            src="/images/bg2.svg"
-            alt=""
-            className="w-full h-full object-contain"
-          />
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
           {collections.map((item, index) => {
             // Different animations based on position
             const slideDirection = index === 0 ? -100 : index === 2 ? 100 : 0;
@@ -96,7 +87,7 @@ export default function CraftsmanshipProcess() {
                 {/* Image Container */}
                 <div className="relative  overflow-hidden">
                   <motion.img
-                    src={`/images/craftsmanshipProcess/${item.id}.png`}
+                    src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/craftsmanshipProcess/${item.id}.webp`}
                     alt={item.header}
                     className="w-full h-full object-cover"
                     whileHover={{ scale: 1.05 }}
@@ -132,7 +123,7 @@ export default function CraftsmanshipProcess() {
       </div>
        <div className="  absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full  opacity-70 pointer-events-none z-0">
           <img
-            src="/images/craftsmanshipProcess/bg.svg"
+            src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/craftsmanshipProcess/bg.svg`}
             alt=""
             className="w-full h-full object-contain"
           />
@@ -140,7 +131,7 @@ export default function CraftsmanshipProcess() {
               {/* Mobile Background Pattern - Vertical (Rotated 90deg) */}
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 h- w-[300vh] opacity-70 pointer-events-none z-0">
           <img
-            src="/images/craftsmanshipProcess/bg.svg"
+            src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/craftsmanshipProcess/bg.svg`}
             alt=""
             className="w-full h-full object-contain rotate-90"
           />

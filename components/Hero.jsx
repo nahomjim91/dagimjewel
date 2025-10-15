@@ -7,10 +7,10 @@ export default function HeroSection() {
   const [isAnimating, setIsAnimating] = useState(false);
 
   const images = [
-    "/images/hero/1.png",
-    "/images/hero/2.png",
-    "/images/hero/3.png",
-    "/images/hero/4.png",
+    "/hero/1.webp",
+    "/hero/2.webp",
+    "/hero/3.webp",
+    "/hero/4.webp",
   ];
 
   useEffect(() => {
@@ -55,10 +55,9 @@ export default function HeroSection() {
       {/* content */}
      <div 
         className="relative  w-full bg-cover bg-center overflow-hidden"
-        // style={{ backgroundImage: "url('/images/hero/bg.png')" }}
       >
         <img
-          src="/images/hero/bg.png"
+          src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/hero/bg.webp`}
           alt="Heritage jewelry collection"
           className=""
         />
@@ -74,7 +73,7 @@ export default function HeroSection() {
               }`}
             >
               <img
-                src={img}
+                src={process.env.NEXT_PUBLIC_IMAGE_URL + img}
                 alt={`Heritage jewelry collection ${index + 1}`}
                 className=""
               />

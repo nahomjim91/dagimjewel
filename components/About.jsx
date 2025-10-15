@@ -12,7 +12,7 @@ export default function AboutSection() {
     <div className="relative w-full h-[130vh] overflow-hidden mt-10">
       {/* Background Image */}
       <img
-        src="/images/about/bg.png"
+        src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/about/bg.webp`}
         alt="Heritage jewelry collection"
         className="absolute inset-0"
       />
@@ -74,7 +74,7 @@ export default function AboutSection() {
                 {/* Image with golden border */}
                 <div className="relative rounded-lg overflow-hidden shadow-2xl">
                   <img
-                    src="/images/about/man.png"
+                    src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/about/man.webp`}
                     alt="Dagim T.Hailu - Artisan"
                     className="w-full h-auto"
                   />

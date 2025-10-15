@@ -11,7 +11,14 @@ export const metadata = {
   title: "Heritage in Gold",
   description: "Crafted with passion, inspired by tradition",
 };
-
+// if (typeof window !== "undefined" && process.env.NODE_ENV === "development") {
+//   window.__REACT_DEVTOOLS_GLOBAL_HOOK__ = {
+//     ...window.__REACT_DEVTOOLS_GLOBAL_HOOK__,
+//     inject: () => {},
+//     onCommitFiberRoot: () => {},
+//     onCommitFiberUnmount: () => {},
+//   };
+// }
 export default function RootLayout({ children }) {
   return (
     <html lang="en">

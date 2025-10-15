@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
-
 const testimonials = [
   {
     id: 1,
@@ -25,10 +24,10 @@ const testimonials = [
     id: 4,
     text: "DagimJewel transformed my vision into reality. Their expertise and dedication to perfection is truly remarkable.",
     author: "Sara Yohannes",
-  }
+  },
 ];
 export default function AboutSection() {
-    const ref = useRef(null);
+  const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [currentIndex, setCurrentIndex] = useState(0);
 
@@ -40,12 +39,11 @@ export default function AboutSection() {
     return () => clearInterval(interval);
   }, []);
 
-
   return (
     <div className="relative w-full  overflow-hidden mt-10">
       {/* Background Image */}
       <img
-        src="/images/about/bg.png"
+        src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/about/bg.webp`}
         alt="Heritage jewelry collection"
         className="absolute inset-0 w-full h-full object-cover"
       />
@@ -100,18 +98,18 @@ export default function AboutSection() {
           <div className="relative bg-bg-card rounded-lg shadow-2xl overflow-hidden">
             {/* Decorative Border Pattern - Top Left */}
             <div className="absolute top-0 left-0 w-16 h-full opacity-60">
-              <img 
-                src="/images/line.svg" 
-                alt="" 
+              <img
+                src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/line.svg`}
+                alt=""
                 className="w-full h-full object-contain"
               />
             </div>
 
             {/* Decorative Border Pattern - Bottom Right */}
             <div className="absolute bottom-0 right-0 w-16 h-full opacity-60 transform rotate-180">
-              <img 
-                src="/images/line.svg" 
-                alt="" 
+              <img
+                src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/line.svg`}
+                alt=""
                 className="w-full h-full object-contain"
               />
             </div>
@@ -125,14 +123,14 @@ export default function AboutSection() {
                 transition={{ duration: 0.6, delay: 0.8 }}
                 className="absolute top-8 left-8 w-12 h-12 md:w-16 md:h-16 opacity-30"
               >
-                <img 
-                  src="/images/quote.svg" 
-                  alt="Quote" 
+                <img
+                src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/quote.svg`}
+                  alt="Quote"
                   className="w-full h-full object-contain text-yellow-600"
                 />
               </motion.div>
 
-             {/* Testimonial Text - Animated */}
+              {/* Testimonial Text - Animated */}
               <div className="text-center mb-8 min-h-[120px] md:min-h-[150px] flex items-center justify-center">
                 <AnimatePresence mode="wait">
                   <motion.blockquote
@@ -173,9 +171,9 @@ export default function AboutSection() {
                 transition={{ duration: 0.6, delay: 0.8 }}
                 className="absolute bottom-8 right-8 w-12 h-12 md:w-16 md:h-16 opacity-30 transform rotate-180"
               >
-                <img 
-                  src="/images/quote.svg" 
-                  alt="Quote" 
+                <img
+                src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/quote.svg`}
+                  alt="Quote"
                   className="w-full h-full object-contain text-yellow-600"
                 />
               </motion.div>

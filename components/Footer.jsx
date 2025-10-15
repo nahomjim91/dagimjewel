@@ -30,7 +30,7 @@ export default function Footer() {
           {/* Logo */}
           <motion.div transition={{ duration: 0.3 }} className="">
             <Image
-              src="/images/logo.png"
+              src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/logo.webp`}
               alt="Dagim Jewelry Logo"
               width={200}
               height={60}

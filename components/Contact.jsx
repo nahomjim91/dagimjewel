@@ -33,7 +33,7 @@ export default function Contact() {
       className="min-h-screen bg-center text-white"
       style={{
         backgroundImage: `
-      url('/images/jewelry.svg')
+      url('${process.env.NEXT_PUBLIC_IMAGE_URL}/jewelry.svg')
     `,
         backgroundBlendMode: "overlay", // or "multiply", "soft-light", "screen"
       }}

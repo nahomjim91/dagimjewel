@@ -20,11 +20,12 @@
   --color-charcoal: #1A1A1A;
   --color-soft-gray: #C0C0C0;
 }
+/* bg-gradient-to-r from-gold via-light-gold to-gold-dark  */
 .body {
 
   font-family: 'Cinzel', serif;
 }
 .about-bg {
-  background-image: url('/images/craftsmanshipProcess/bg.svg');
+  background-image: url('https://portfolio.primaeri.com/storageImage/dagim-jewelry/images/craftsmanshipProcess/bg.svg');
   background-position: center; ;
 }

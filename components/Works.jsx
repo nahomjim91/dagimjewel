@@ -22,7 +22,7 @@ export default function WorkCollection ()  {
       {/* Top Left Corner */}
       <div className="absolute top-0 left-0 w-64 h-64 pointer-events-none opacity-30">
         <img 
-          src="/images/works/bgTL.svg" 
+          src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/works/bgTL.svg`} 
           alt="" 
           className="w-full h-full object-cover"
         />
@@ -31,7 +31,7 @@ export default function WorkCollection ()  {
       {/* Top Right Corner */}
       <div className="absolute top-0 right-0 w-64 h-64 pointer-events-none opacity-30 ">
         <img 
-          src="/images/works/bgTR.svg" 
+          src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/works/bgTR.svg`} 
           alt="" 
           className="w-full h-full object-cover"
         />
@@ -40,7 +40,7 @@ export default function WorkCollection ()  {
       {/* Bottom Left Corner */}
       <div className="absolute bottom-0 left-0 w-64 h-64 pointer-events-none opacity-30 ">
         <img 
-          src="/images/works/bgBL.svg" 
+          src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/works/bgBL.svg`} 
           alt="" 
           className="w-full h-full object-cover"
         />
@@ -49,7 +49,7 @@ export default function WorkCollection ()  {
       {/* Bottom Right Corner */}
       <div className="absolute bottom-0 right-0 w-64 h-64 pointer-events-none opacity-30 transform ">
         <img 
-          src="/images/works/bgBR.svg" 
+          src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/works/bgBR.svg`} 
           alt="" 
           className="w-full h-full object-cover"
         />
@@ -105,7 +105,7 @@ export default function WorkCollection ()  {
             {/* Image Container */}
             <div className="relative aspect-square">
               <img
-                src={`/images/works/${item.id}.png`}
+                src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/works/${item.id}.webp`}
                 alt={item.name}
                 className="w-full h-full object-fill"
               />
