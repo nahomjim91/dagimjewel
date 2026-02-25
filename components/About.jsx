@@ -76,7 +76,7 @@ export default function AboutSection() {
                   <img
                     src={`${process.env.NEXT_PUBLIC_IMAGE_URL}/about/man.webp`}
                     alt="Dagim T.Hailu - Artisan"
-                    className="w-full h-auto"
+                    className="w-full h-auto "
                   />
                 </div>
 
